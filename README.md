@@ -26,6 +26,8 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 ![image](https://github.com/ramjan1729/Single-server-infinite-capacity---Markov-Model/assets/103921593/5f1fd58d-5929-4c51-89ea-4cef009e5bad)
 
 ## Output :
+<img width="719" height="492" alt="image" src="https://github.com/user-attachments/assets/7187134f-93f5-4b52-a663-fba5c55eaded" />
 
 ## Result :
 
+thus,the output is successuflly verified
